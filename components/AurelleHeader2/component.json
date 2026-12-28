@@ -1,0 +1,14 @@
+{
+  "key": "AurelleHeader2",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "AurelleHeader2",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "homeHref",
+    "contactCta",
+    "navLinks"
+  ],
+  "defaultContent": {}
+}

@@ -1,0 +1,13 @@
+{
+  "key": "AurelleJewellery2",
+  "sectionType": "Jewellery",
+  "folder": "jewellery",
+  "name": "AurelleJewellery2",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "panels"
+  ],
+  "defaultContent": {}
+}

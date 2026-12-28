@@ -1,0 +1,11 @@
+{
+  "key": "AurelleCraft2",
+  "sectionType": "Craftsmanship",
+  "folder": "craftsmanship",
+  "name": "AurelleCraft2",
+  "editorFields": [
+    "sectionId",
+    "cards"
+  ],
+  "defaultContent": {}
+}

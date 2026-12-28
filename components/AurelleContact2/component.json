@@ -1,0 +1,15 @@
+{
+  "key": "AurelleContact2",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "AurelleContact2",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "image",
+    "imageAlt",
+    "form"
+  ],
+  "defaultContent": {}
+}

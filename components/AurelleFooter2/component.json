@@ -1,0 +1,26 @@
+{
+  "key": "AurelleFooter2",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "AurelleFooter2",
+  "editorFields": [
+    "logo",
+    "logoAlt",
+    "homeHref",
+    "homeAriaLabel",
+    "description",
+    "socialAriaPrefix",
+    "socialLinks",
+    "exploreTitle",
+    "exploreLinks",
+    "maisonTitle",
+    "maisonLinks",
+    "atelierTitle",
+    "copyrightPrefix",
+    "copyrightCompany",
+    "logoImage",
+    "image",
+    "brand"
+  ],
+  "defaultContent": {}
+}

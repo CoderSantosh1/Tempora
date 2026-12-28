@@ -1,0 +1,13 @@
+{
+  "key": "AurelleCollections2",
+  "sectionType": "Collections",
+  "folder": "collections",
+  "name": "AurelleCollections2",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "items"
+  ],
+  "defaultContent": {}
+}

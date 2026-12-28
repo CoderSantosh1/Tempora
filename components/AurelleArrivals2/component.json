@@ -1,0 +1,16 @@
+{
+  "key": "AurelleArrivals2",
+  "sectionType": "NewArrivals",
+  "folder": "newarrivals",
+  "name": "AurelleArrivals2",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "autoPlayMs",
+    "controls",
+    "hoverAltSuffix",
+    "items"
+  ],
+  "defaultContent": {}
+}

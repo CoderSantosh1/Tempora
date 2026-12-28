@@ -1,0 +1,15 @@
+{
+  "key": "AurelleHero2",
+  "sectionType": "Hero",
+  "folder": "hero",
+  "name": "AurelleHero2",
+  "editorFields": [
+    "sectionId",
+    "ariaLabel",
+    "heroImage",
+    "heroImageAlt",
+    "video",
+    "videoType"
+  ],
+  "defaultContent": {}
+}

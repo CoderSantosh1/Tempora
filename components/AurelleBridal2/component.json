@@ -1,0 +1,16 @@
+{
+  "key": "AurelleBridal2",
+  "sectionType": "Bridal",
+  "folder": "bridal",
+  "name": "AurelleBridal2",
+  "editorFields": [
+    "sectionId",
+    "title",
+    "tagline",
+    "zoomScale",
+    "image",
+    "imageAlt",
+    "cta"
+  ],
+  "defaultContent": {}
+}

@@ -1,0 +1,18 @@
+{
+  "key": "AurelleAbout2",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "AurelleAbout2",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "titleLine1",
+    "titleLine2",
+    "tagline",
+    "description",
+    "stats",
+    "cta",
+    "images"
+  ],
+  "defaultContent": {}
+}
