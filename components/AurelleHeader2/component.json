@@ -10,5 +10,66 @@
     "contactCta",
     "navLinks"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "logo": "assets/images/tempora-logo-full.webp",
+    "logoAlt": "Tempora Haute Horlogerie",
+    "homeHref": "#home",
+    "homeAriaLabel": "Tempora Haute Horlogerie Home",
+    "leftNavAriaLabel": "Primary Left Navigation",
+    "rightNavAriaLabel": "Primary Right Navigation",
+    "mobileNavAriaLabel": "Mobile Navigation Drawer",
+    "openMenuAriaLabel": "Open navigation menu",
+    "closeMenuAriaLabel": "Close navigation menu",
+    "contactCta": {
+      "label": "Contact Us",
+      "href": "#contact"
+    },
+    "navLinks": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "about",
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "id": "new-arrivals",
+        "label": "New Arrivals",
+        "href": "#new-arrivals"
+      },
+      {
+        "id": "gold-diamond",
+        "label": "Craftsmanship",
+        "href": "#gold-diamond"
+      },
+      {
+        "id": "collections",
+        "label": "Collections",
+        "href": "#collections"
+      },
+      {
+        "id": "bridal",
+        "label": "Bespoke",
+        "href": "#bridal"
+      },
+      {
+        "id": "jewellery",
+        "label": "Timepieces",
+        "href": "#jewellery"
+      },
+      {
+        "id": "contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "logoImage": "assets/images/tempora-logo-full.webp",
+    "image": "assets/images/tempora-logo-full.webp",
+    "scrollToTop": {
+      "ariaLabel": "Scroll back to top"
+    }
+  }
 }

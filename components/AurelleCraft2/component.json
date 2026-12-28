@@ -7,5 +7,27 @@
     "sectionId",
     "cards"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "sectionId": "gold-diamond",
+    "cards": [
+      {
+        "id": "diamonds",
+        "eyebrow": "01 / CALIBRE",
+        "title": "MOVEMENTS",
+        "image": "assets/images/craft-movements.webp",
+        "alt": "Master watchmaker inspecting intricate Swiss mechanical watch gears",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      },
+      {
+        "id": "gold",
+        "eyebrow": "02 / METALLURGY",
+        "title": "18K GOLD CASES",
+        "image": "assets/images/craft-gold-cases.webp",
+        "alt": "Hand-finished 18K rose gold integrated watch case and bracelet",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      }
+    ]
+  }
 }

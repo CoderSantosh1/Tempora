@@ -12,5 +12,16 @@
     "imageAlt",
     "cta"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "sectionId": "bridal",
+    "title": "BESPOKE",
+    "tagline": "Grand Complications & Custom Dials",
+    "zoomScale": 2.4,
+    "image": "assets/images/bespoke-complication.webp",
+    "imageAlt": "Tempora bespoke mechanical chronograph macro dial and bezel craftsmanship",
+    "cta": {
+      "label": "BOOK APPOINTMENT",
+      "href": "#contact"
+    }
+  }
 }

@@ -11,5 +11,25 @@
     "imageAlt",
     "form"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "sectionId": "contact",
+    "eyebrow": "PRIVATE SALON",
+    "title": "CONTACT",
+    "image": "assets/images/boutique-marble.webp",
+    "imageAlt": "Tempora Haute Horlogerie private flagship boutique salon",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Email",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Message",
+      "submitLabel": "SEND",
+      "successBadge": "Message Received",
+      "successGreetingPrefix": "Thank you,",
+      "successTextBefore": "Our Tempora Private Concierge will respond to",
+      "successTextAfter": "shortly.",
+      "resetLabel": "Send Another"
+    }
+  }
 }

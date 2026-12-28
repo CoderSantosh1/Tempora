@@ -22,5 +22,98 @@
     "image",
     "brand"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "logo": "assets/images/tempora-logo-full.webp",
+    "logoAlt": "Tempora Haute Horlogerie",
+    "homeHref": "#home",
+    "homeAriaLabel": "Tempora Haute Horlogerie Home",
+    "description": "Swiss-crafted mechanical chronographs, 18K gold dress watches, and bespoke complications assembled at our private haute horlogerie atelier since 1998.",
+    "socialAriaPrefix": "Tempora",
+    "socialLinks": [
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "href": "https://instagram.com",
+        "icon": "instagram"
+      },
+      {
+        "id": "facebook",
+        "label": "Facebook",
+        "href": "https://facebook.com",
+        "icon": "facebook"
+      },
+      {
+        "id": "youtube",
+        "label": "YouTube",
+        "href": "https://youtube.com",
+        "icon": "youtube"
+      },
+      {
+        "id": "twitter",
+        "label": "Twitter",
+        "href": "https://x.com",
+        "icon": "twitter"
+      }
+    ],
+    "exploreTitle": "Explore",
+    "exploreLinks": [
+      {
+        "id": "footer-home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "footer-about",
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "id": "footer-new-arrivals",
+        "label": "New Arrivals",
+        "href": "#new-arrivals"
+      },
+      {
+        "id": "footer-gold-diamond",
+        "label": "Craftsmanship",
+        "href": "#gold-diamond"
+      }
+    ],
+    "maisonTitle": "Maison",
+    "maisonLinks": [
+      {
+        "id": "footer-collections",
+        "label": "Collections",
+        "href": "#collections"
+      },
+      {
+        "id": "footer-bridal",
+        "label": "Bespoke",
+        "href": "#bridal"
+      },
+      {
+        "id": "footer-jewellery",
+        "label": "Timepieces",
+        "href": "#jewellery"
+      },
+      {
+        "id": "footer-contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "atelierTitle": "Private Salon",
+    "copyrightPrefix": "Copyright ©",
+    "copyrightCompany": "Tempora Haute Horlogerie. All Rights Reserved.",
+    "designedByPrefix": "Designed by",
+    "designedByName": "Lestow",
+    "designedByHref": "https://lestow.com",
+    "logoImage": "assets/images/tempora-logo-full.webp",
+    "image": "assets/images/tempora-logo-full.webp",
+    "brand": {
+      "phone": "+41 22 000 0000",
+      "email": "concierge@tempora-watches.com",
+      "emailHref": "mailto:concierge@tempora-watches.com",
+      "fullAddress": "Rue du Rhône 42, 1204 Geneva, Switzerland"
+    }
+  }
 }

@@ -14,5 +14,53 @@
     "cta",
     "images"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "sectionId": "about",
+    "eyebrow": "ABOUT US",
+    "titleLine1": "A LEGACY OF",
+    "titleLine2": "PRECISION",
+    "tagline": "Swiss-crafted mechanical timepieces since 1998.",
+    "description": "Every Tempora timepiece is hand-assembled in our Geneva atelier—uniting centuries of horological heritage with modern precision to craft mechanical heirlooms built to endure across generations.",
+    "stats": [
+      {
+        "id": "heritage-years",
+        "target": 25,
+        "suffix": "+",
+        "line1": "Years of",
+        "line2": "Heritage"
+      },
+      {
+        "id": "gia-certified",
+        "target": 100,
+        "suffix": "%",
+        "line1": "Swiss",
+        "line2": "Certified"
+      },
+      {
+        "id": "bespoke-creations",
+        "target": 500,
+        "suffix": "+",
+        "line1": "Limited",
+        "line2": "Editions"
+      }
+    ],
+    "cta": {
+      "label": "CONTACT US",
+      "href": "#contact"
+    },
+    "images": {
+      "sketch": {
+        "key": "assets/images/atelier-sketch.webp",
+        "alt": "Tempora watchmaker workbench with loupe, tweezers, and open mechanical movement"
+      },
+      "tools": {
+        "key": "assets/images/atelier-tools.webp",
+        "alt": "Master watchmaker calibrating a Swiss mechanical caliber with precision tools"
+      },
+      "ring": {
+        "key": "assets/images/atelier-watch.webp",
+        "alt": "Finished rose gold emerald-dial Tempora luxury chronograph on dark obsidian backdrop"
+      }
+    }
+  }
 }

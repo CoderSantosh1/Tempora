@@ -12,5 +12,73 @@
     "hoverAltSuffix",
     "items"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "sectionId": "new-arrivals",
+    "eyebrow": "LATEST TIMEPIECES",
+    "title": "NEW ARRIVALS",
+    "autoPlayMs": 2800,
+    "controls": {
+      "prevAriaLabel": "Previous timepiece",
+      "nextAriaLabel": "Next timepiece"
+    },
+    "hoverAltSuffix": "worn on wrist",
+    "items": [
+      {
+        "id": "emerald-chronographe",
+        "name": "Tempora Emerald Chrono",
+        "subtitle": "18K Rose Gold Sunburst Emerald Dial Chronograph",
+        "metal": "18K Rose Gold",
+        "image": "assets/images/new-arrival-emerald.webp",
+        "hoverImage": "assets/images/hover-emerald.webp"
+      },
+      {
+        "id": "nocturne-automatique",
+        "name": "Calibre Nocturne Auto",
+        "subtitle": "Integrated Steel Deep Blue Automatic Watch",
+        "metal": "Brushed Stainless Steel",
+        "image": "assets/images/new-arrival-nocturne.webp",
+        "hoverImage": "assets/images/hover-nocturne.webp"
+      },
+      {
+        "id": "sovereign-aurum-rose",
+        "name": "Sovereign Aurum Rose",
+        "subtitle": "Sculpted 18K Rose Gold Integrated Bracelet",
+        "metal": "18K Rose Gold",
+        "image": "assets/images/new-arrival-rose.webp",
+        "hoverImage": "assets/images/hover-rose.webp"
+      },
+      {
+        "id": "meridian-diver-300m",
+        "name": "Meridian Diver 300M",
+        "subtitle": "Ceramic Bezel Automatic Professional Diver",
+        "metal": "316L Marine Steel",
+        "image": "assets/images/new-arrival-diver.webp",
+        "hoverImage": "assets/images/hover-diver.webp"
+      },
+      {
+        "id": "geneve-heritage-gold",
+        "name": "Genève Heritage Gold",
+        "subtitle": "Diamond-Set 18K Yellow Gold Dress Classic",
+        "metal": "18K Yellow Gold",
+        "image": "assets/images/new-arrival-heritage.webp",
+        "hoverImage": "assets/images/hover-heritage.webp"
+      },
+      {
+        "id": "atelier-obsidian-chrono",
+        "name": "Atelier Obsidian Chrono",
+        "subtitle": "Multi-Register Tachymeter Mechanical Chronograph",
+        "metal": "Titanium & Steel",
+        "image": "assets/images/new-arrival-obsidian.webp",
+        "hoverImage": "assets/images/hover-obsidian.webp"
+      },
+      {
+        "id": "imperiale-perpetual",
+        "name": "Imperiale Perpetual",
+        "subtitle": "Dark Dial Complications Edition Automatic",
+        "metal": "Forged Carbon & Steel",
+        "image": "assets/images/new-arrival-perpetual.webp",
+        "hoverImage": "assets/images/hover-perpetual.webp"
+      }
+    ]
+  }
 }

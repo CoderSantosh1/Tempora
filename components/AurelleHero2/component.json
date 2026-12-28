@@ -11,5 +11,12 @@
     "video",
     "videoType"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "sectionId": "home",
+    "ariaLabel": "Tempora Haute Horlogerie Showcase",
+    "heroImage": "assets/images/hero-watch.webp",
+    "heroImageAlt": "Tempora 18K rose gold emerald-dial mechanical chronograph showcase",
+    "video": "",
+    "videoType": "video/mp4"
+  }
 }

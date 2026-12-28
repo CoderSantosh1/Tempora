@@ -9,5 +9,43 @@
     "title",
     "panels"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "sectionId": "jewellery",
+    "eyebrow": "FINE CATEGORIES",
+    "title": "TIMEPIECES",
+    "panels": [
+      {
+        "id": "chronographs",
+        "title": "Chronographs",
+        "image": "assets/images/cat-chronographs.webp",
+        "hoverImage": "assets/images/cat-chronographs-hover.webp",
+        "alt": "Tempora luxury mechanical chronographs collection",
+        "hoverAlt": "Tempora precision tachymeter chronograph closeup"
+      },
+      {
+        "id": "automatic",
+        "title": "Automatic",
+        "image": "assets/images/cat-automatic.webp",
+        "hoverImage": "assets/images/cat-automatic-hover.webp",
+        "alt": "Tempora classic automatic leather-strap watches",
+        "hoverAlt": "Master watchmaker calibrating automatic watch caliber"
+      },
+      {
+        "id": "diver",
+        "title": "Diver",
+        "image": "assets/images/cat-diver.webp",
+        "hoverImage": "assets/images/cat-diver-hover.webp",
+        "alt": "Tempora professional marine steel diver watches",
+        "hoverAlt": "Tempora diver timepiece presented in emerald collector box"
+      },
+      {
+        "id": "dress",
+        "title": "Dress Watches",
+        "image": "assets/images/cat-dress.webp",
+        "hoverImage": "assets/images/cat-dress-hover.webp",
+        "alt": "Tempora ultra-thin gold bezel black dial dress watches",
+        "hoverAlt": "Tempora boutique display showcasing dress timepieces"
+      }
+    ]
+  }
 }

@@ -9,5 +9,29 @@
     "title",
     "items"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "sectionId": "collections",
+    "eyebrow": "SIGNATURE EDITIONS",
+    "title": "COLLECTIONS",
+    "items": [
+      {
+        "id": "royal-heritage",
+        "title": "ROYAL HERITAGE",
+        "image": "assets/images/collection-heritage.webp",
+        "alt": "Tempora Royal Heritage — 18K gold diamond-set dress timepiece"
+      },
+      {
+        "id": "nocturne",
+        "title": "NOCTURNE",
+        "image": "assets/images/collection-nocturne.webp",
+        "alt": "Tempora Nocturne — Deep-blue integrated automatic watch in midnight light"
+      },
+      {
+        "id": "sculptural-gold",
+        "title": "OBSIDIAN SPORT",
+        "image": "assets/images/collection-sculptural.webp",
+        "alt": "Tempora Obsidian Sport — Dark dial mechanical chronograph on wet slate"
+      }
+    ]
+  }
 }
