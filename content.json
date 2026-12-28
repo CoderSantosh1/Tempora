@@ -328,14 +328,6 @@
         "rightPortraitImage": "https://lestow-uploads.s3.ap-south-1.amazonaws.com/themes/zivara1/assets/hero/hero-model.webp",
         "rightHeadingHighlight": "Modern Couture"
       },
-      "AurelleHero2": {
-        "sectionId": "home",
-        "ariaLabel": "Tempora Haute Horlogerie Showcase",
-        "heroImage": "assets/images/hero-watch.webp",
-        "heroImageAlt": "Tempora 18K rose gold emerald-dial mechanical chronograph showcase",
-        "video": "",
-        "videoType": "video/mp4"
-      },
       "CavelorHero1": {
         "leftImage": "https://lestow-uploads.s3.ap-south-1.amazonaws.com/themes/cavelor-20261112233000/assets/banner/left.webp",
         "leftImageAlt": "CAVÉLOR Haute Couture Model on Steps",
@@ -434,6 +426,14 @@
           "href": "#contact",
           "text": "Contact Us"
         }
+      },
+      "TemporaHero1": {
+        "sectionId": "home",
+        "ariaLabel": "Tempora Haute Horlogerie Showcase",
+        "heroImage": "assets/images/hero-watch.webp",
+        "heroImageAlt": "Tempora 18K rose gold emerald-dial mechanical chronograph showcase",
+        "video": "",
+        "videoType": "video/mp4"
       }
     },
     "About": {
@@ -648,55 +648,6 @@
         "headingMain": "The Essence of ",
         "headingHighlight": "Modern Luxury"
       },
-      "AurelleAbout2": {
-        "sectionId": "about",
-        "eyebrow": "ABOUT US",
-        "titleLine1": "A LEGACY OF",
-        "titleLine2": "PRECISION",
-        "tagline": "Swiss-crafted mechanical timepieces since 1998.",
-        "description": "Every Tempora timepiece is hand-assembled in our Geneva atelier—uniting centuries of horological heritage with modern precision to craft mechanical heirlooms built to endure across generations.",
-        "stats": [
-          {
-            "id": "heritage-years",
-            "target": 25,
-            "suffix": "+",
-            "line1": "Years of",
-            "line2": "Heritage"
-          },
-          {
-            "id": "gia-certified",
-            "target": 100,
-            "suffix": "%",
-            "line1": "Swiss",
-            "line2": "Certified"
-          },
-          {
-            "id": "bespoke-creations",
-            "target": 500,
-            "suffix": "+",
-            "line1": "Limited",
-            "line2": "Editions"
-          }
-        ],
-        "cta": {
-          "label": "CONTACT US",
-          "href": "#contact"
-        },
-        "images": {
-          "sketch": {
-            "key": "assets/images/atelier-sketch.webp",
-            "alt": "Tempora watchmaker workbench with loupe, tweezers, and open mechanical movement"
-          },
-          "tools": {
-            "key": "assets/images/atelier-tools.webp",
-            "alt": "Master watchmaker calibrating a Swiss mechanical caliber with precision tools"
-          },
-          "ring": {
-            "key": "assets/images/atelier-watch.webp",
-            "alt": "Finished rose gold emerald-dial Tempora luxury chronograph on dark obsidian backdrop"
-          }
-        }
-      },
       "CavelorAbout1": {
         "eyebrow": "ABOUT US",
         "buttonLink": "/about",
@@ -897,6 +848,55 @@
         "secondaryImage": "https://lestow-uploads.s3.ap-south-1.amazonaws.com/themes/stridova-footwear1/assets/about/about-2.webp",
         "primaryImageAlt": "A shoemaker carving a blue shoe last with a small knife at a worn workbench",
         "secondaryImageAlt": "Hands tracing a shoe sole pattern with a pen on a piece of suede leather"
+      },
+      "TemporaAbout1": {
+        "sectionId": "about",
+        "eyebrow": "ABOUT US",
+        "titleLine1": "A LEGACY OF",
+        "titleLine2": "PRECISION",
+        "tagline": "Swiss-crafted mechanical timepieces since 1998.",
+        "description": "Every Tempora timepiece is hand-assembled in our Geneva atelier—uniting centuries of horological heritage with modern precision to craft mechanical heirlooms built to endure across generations.",
+        "stats": [
+          {
+            "id": "heritage-years",
+            "target": 25,
+            "suffix": "+",
+            "line1": "Years of",
+            "line2": "Heritage"
+          },
+          {
+            "id": "gia-certified",
+            "target": 100,
+            "suffix": "%",
+            "line1": "Swiss",
+            "line2": "Certified"
+          },
+          {
+            "id": "bespoke-creations",
+            "target": 500,
+            "suffix": "+",
+            "line1": "Limited",
+            "line2": "Editions"
+          }
+        ],
+        "cta": {
+          "label": "CONTACT US",
+          "href": "#contact"
+        },
+        "images": {
+          "sketch": {
+            "key": "assets/images/atelier-sketch.webp",
+            "alt": "Tempora watchmaker workbench with loupe, tweezers, and open mechanical movement"
+          },
+          "tools": {
+            "key": "assets/images/atelier-tools.webp",
+            "alt": "Master watchmaker calibrating a Swiss mechanical caliber with precision tools"
+          },
+          "ring": {
+            "key": "assets/images/atelier-watch.webp",
+            "alt": "Finished rose gold emerald-dial Tempora luxury chronograph on dark obsidian backdrop"
+          }
+        }
       }
     },
     "RvFaq": {
@@ -1679,7 +1679,7 @@
       }
     },
     "Bridal": {
-      "AurelleBridal2": {
+      "TemporaBridal1": {
         "sectionId": "bridal",
         "title": "BESPOKE",
         "tagline": "Grand Complications & Custom Dials",
@@ -2216,100 +2216,6 @@
         "socialTitle": "Connect With Us",
         "copyrightText": "Copyright © 2026. All rights reserved. Powered by Lestow.",
         "quickLinksTitle": "Quick Links"
-      },
-      "AurelleFooter2": {
-        "logo": "assets/images/tempora-logo-full.webp",
-        "logoAlt": "Tempora Haute Horlogerie",
-        "homeHref": "#home",
-        "homeAriaLabel": "Tempora Haute Horlogerie Home",
-        "description": "Swiss-crafted mechanical chronographs, 18K gold dress watches, and bespoke complications assembled at our private haute horlogerie atelier since 1998.",
-        "socialAriaPrefix": "Tempora",
-        "socialLinks": [
-          {
-            "id": "instagram",
-            "label": "Instagram",
-            "href": "https://instagram.com",
-            "icon": "instagram"
-          },
-          {
-            "id": "facebook",
-            "label": "Facebook",
-            "href": "https://facebook.com",
-            "icon": "facebook"
-          },
-          {
-            "id": "youtube",
-            "label": "YouTube",
-            "href": "https://youtube.com",
-            "icon": "youtube"
-          },
-          {
-            "id": "twitter",
-            "label": "Twitter",
-            "href": "https://x.com",
-            "icon": "twitter"
-          }
-        ],
-        "exploreTitle": "Explore",
-        "exploreLinks": [
-          {
-            "id": "footer-home",
-            "label": "Home",
-            "href": "#home"
-          },
-          {
-            "id": "footer-about",
-            "label": "About Us",
-            "href": "#about"
-          },
-          {
-            "id": "footer-new-arrivals",
-            "label": "New Arrivals",
-            "href": "#new-arrivals"
-          },
-          {
-            "id": "footer-gold-diamond",
-            "label": "Craftsmanship",
-            "href": "#gold-diamond"
-          }
-        ],
-        "maisonTitle": "Maison",
-        "maisonLinks": [
-          {
-            "id": "footer-collections",
-            "label": "Collections",
-            "href": "#collections"
-          },
-          {
-            "id": "footer-bridal",
-            "label": "Bespoke",
-            "href": "#bridal"
-          },
-          {
-            "id": "footer-jewellery",
-            "label": "Timepieces",
-            "href": "#jewellery"
-          },
-          {
-            "id": "footer-contact",
-            "label": "Contact Us",
-            "href": "#contact"
-          }
-        ],
-        "atelierTitle": "Private Salon",
-        "copyrightPrefix": "Copyright ©",
-        "copyrightCompany": "Tempora Haute Horlogerie. All Rights Reserved.",
-        "designedByPrefix": "Designed by",
-        "designedByName": "Lestow",
-        "designedByHref": "https://lestow.com",
-        "logoImage": "assets/images/tempora-logo-full.webp",
-        "image": "assets/images/tempora-logo-full.webp",
-        "brand": {
-          "phone": "+41 22 000 0000",
-          "email": "concierge@tempora-watches.com",
-          "emailHref": "mailto:concierge@tempora-watches.com",
-          "fullAddress": "Rue du Rhône 42, 1204 Geneva, Switzerland"
-        }
       },
       "CavelorFooter1": {
         "logo": "https://lestow-uploads.s3.ap-south-1.amazonaws.com/themes/cavelor-20261112233000/assets/logo/logo-w.webp",
@@ -3071,6 +2977,100 @@
         ],
         "contactTitle": "Get in Touch",
         "copyrightText": "© 2026 Stridova Footwear Co. All Rights Reserved. Powered by {poweredBy}."
+      },
+      "TemporaFooter1": {
+        "logo": "assets/images/tempora-logo-full.webp",
+        "logoAlt": "Tempora Haute Horlogerie",
+        "homeHref": "#home",
+        "homeAriaLabel": "Tempora Haute Horlogerie Home",
+        "description": "Swiss-crafted mechanical chronographs, 18K gold dress watches, and bespoke complications assembled at our private haute horlogerie atelier since 1998.",
+        "socialAriaPrefix": "Tempora",
+        "socialLinks": [
+          {
+            "id": "instagram",
+            "label": "Instagram",
+            "href": "https://instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "id": "facebook",
+            "label": "Facebook",
+            "href": "https://facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "id": "youtube",
+            "label": "YouTube",
+            "href": "https://youtube.com",
+            "icon": "youtube"
+          },
+          {
+            "id": "twitter",
+            "label": "Twitter",
+            "href": "https://x.com",
+            "icon": "twitter"
+          }
+        ],
+        "exploreTitle": "Explore",
+        "exploreLinks": [
+          {
+            "id": "footer-home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "footer-about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "footer-new-arrivals",
+            "label": "New Arrivals",
+            "href": "#new-arrivals"
+          },
+          {
+            "id": "footer-gold-diamond",
+            "label": "Craftsmanship",
+            "href": "#gold-diamond"
+          }
+        ],
+        "maisonTitle": "Maison",
+        "maisonLinks": [
+          {
+            "id": "footer-collections",
+            "label": "Collections",
+            "href": "#collections"
+          },
+          {
+            "id": "footer-bridal",
+            "label": "Bespoke",
+            "href": "#bridal"
+          },
+          {
+            "id": "footer-jewellery",
+            "label": "Timepieces",
+            "href": "#jewellery"
+          },
+          {
+            "id": "footer-contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "atelierTitle": "Private Salon",
+        "copyrightPrefix": "Copyright ©",
+        "copyrightCompany": "Tempora Haute Horlogerie. All Rights Reserved.",
+        "designedByPrefix": "Designed by",
+        "designedByName": "Lestow",
+        "designedByHref": "https://lestow.com",
+        "logoImage": "assets/images/tempora-logo-full.webp",
+        "image": "assets/images/tempora-logo-full.webp",
+        "brand": {
+          "phone": "+41 22 000 0000",
+          "email": "concierge@tempora-watches.com",
+          "emailHref": "mailto:concierge@tempora-watches.com",
+          "fullAddress": "Rue du Rhône 42, 1204 Geneva, Switzerland"
+        }
       }
     },
     "Header": {
@@ -3462,68 +3462,6 @@
         "openMenuLabel": "Open navigation menu",
         "closeMenuLabel": "Close navigation menu",
         "drawerDragTitle": "Swipe right to close"
-      },
-      "AurelleHeader2": {
-        "logo": "assets/images/tempora-logo-full.webp",
-        "logoAlt": "Tempora Haute Horlogerie",
-        "homeHref": "#home",
-        "homeAriaLabel": "Tempora Haute Horlogerie Home",
-        "leftNavAriaLabel": "Primary Left Navigation",
-        "rightNavAriaLabel": "Primary Right Navigation",
-        "mobileNavAriaLabel": "Mobile Navigation Drawer",
-        "openMenuAriaLabel": "Open navigation menu",
-        "closeMenuAriaLabel": "Close navigation menu",
-        "contactCta": {
-          "label": "Contact Us",
-          "href": "#contact"
-        },
-        "navLinks": [
-          {
-            "id": "home",
-            "label": "Home",
-            "href": "#home"
-          },
-          {
-            "id": "about",
-            "label": "About Us",
-            "href": "#about"
-          },
-          {
-            "id": "new-arrivals",
-            "label": "New Arrivals",
-            "href": "#new-arrivals"
-          },
-          {
-            "id": "gold-diamond",
-            "label": "Craftsmanship",
-            "href": "#gold-diamond"
-          },
-          {
-            "id": "collections",
-            "label": "Collections",
-            "href": "#collections"
-          },
-          {
-            "id": "bridal",
-            "label": "Bespoke",
-            "href": "#bridal"
-          },
-          {
-            "id": "jewellery",
-            "label": "Timepieces",
-            "href": "#jewellery"
-          },
-          {
-            "id": "contact",
-            "label": "Contact Us",
-            "href": "#contact"
-          }
-        ],
-        "logoImage": "assets/images/tempora-logo-full.webp",
-        "image": "assets/images/tempora-logo-full.webp",
-        "scrollToTop": {
-          "ariaLabel": "Scroll back to top"
-        }
       },
       "CavelorHeader1": {
         "logo": "https://lestow-uploads.s3.ap-south-1.amazonaws.com/themes/cavelor-20261112233000/assets/logo/logo.webp",
@@ -3972,6 +3910,68 @@
         "openMenuLabel": "Open menu",
         "closeMenuLabel": "Close menu",
         "mobileNavLabel": "Mobile"
+      },
+      "TemporaHeader1": {
+        "logo": "assets/images/tempora-logo-full.webp",
+        "logoAlt": "Tempora Haute Horlogerie",
+        "homeHref": "#home",
+        "homeAriaLabel": "Tempora Haute Horlogerie Home",
+        "leftNavAriaLabel": "Primary Left Navigation",
+        "rightNavAriaLabel": "Primary Right Navigation",
+        "mobileNavAriaLabel": "Mobile Navigation Drawer",
+        "openMenuAriaLabel": "Open navigation menu",
+        "closeMenuAriaLabel": "Close navigation menu",
+        "contactCta": {
+          "label": "Contact Us",
+          "href": "#contact"
+        },
+        "navLinks": [
+          {
+            "id": "home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "new-arrivals",
+            "label": "New Arrivals",
+            "href": "#new-arrivals"
+          },
+          {
+            "id": "gold-diamond",
+            "label": "Craftsmanship",
+            "href": "#gold-diamond"
+          },
+          {
+            "id": "collections",
+            "label": "Collections",
+            "href": "#collections"
+          },
+          {
+            "id": "bridal",
+            "label": "Bespoke",
+            "href": "#bridal"
+          },
+          {
+            "id": "jewellery",
+            "label": "Timepieces",
+            "href": "#jewellery"
+          },
+          {
+            "id": "contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "logoImage": "assets/images/tempora-logo-full.webp",
+        "image": "assets/images/tempora-logo-full.webp",
+        "scrollToTop": {
+          "ariaLabel": "Scroll back to top"
+        }
       }
     },
     "Legacy": {
@@ -4766,27 +4766,6 @@
         "formLastNamePlaceholder": "Last Name *",
         "formFirstNamePlaceholder": "First Name *"
       },
-      "AurelleContact2": {
-        "sectionId": "contact",
-        "eyebrow": "PRIVATE SALON",
-        "title": "CONTACT",
-        "image": "assets/images/boutique-marble.webp",
-        "imageAlt": "Tempora Haute Horlogerie private flagship boutique salon",
-        "form": {
-          "nameLabel": "Name",
-          "namePlaceholder": "Name",
-          "emailLabel": "Email",
-          "emailPlaceholder": "Email",
-          "messageLabel": "Message",
-          "messagePlaceholder": "Message",
-          "submitLabel": "SEND",
-          "successBadge": "Message Received",
-          "successGreetingPrefix": "Thank you,",
-          "successTextBefore": "Our Tempora Private Concierge will respond to",
-          "successTextAfter": "shortly.",
-          "resetLabel": "Send Another"
-        }
-      },
       "CavelorContact1": {
         "email": "contact@cavelor.com",
         "hours": "Mon – Sat: 10:00 AM – 7:00 PM",
@@ -5264,6 +5243,27 @@
           "Bulk or corporate order",
           "Visit the store"
         ]
+      },
+      "TemporaContact1": {
+        "sectionId": "contact",
+        "eyebrow": "PRIVATE SALON",
+        "title": "CONTACT",
+        "image": "assets/images/boutique-marble.webp",
+        "imageAlt": "Tempora Haute Horlogerie private flagship boutique salon",
+        "form": {
+          "nameLabel": "Name",
+          "namePlaceholder": "Name",
+          "emailLabel": "Email",
+          "emailPlaceholder": "Email",
+          "messageLabel": "Message",
+          "messagePlaceholder": "Message",
+          "submitLabel": "SEND",
+          "successBadge": "Message Received",
+          "successGreetingPrefix": "Thank you,",
+          "successTextBefore": "Our Tempora Private Concierge will respond to",
+          "successTextAfter": "shortly.",
+          "resetLabel": "Send Another"
+        }
       }
     },
     "Enquire": {
@@ -8441,7 +8441,7 @@
       }
     },
     "Jewellery": {
-      "AurelleJewellery2": {
+      "TemporaJewellery1": {
         "sectionId": "jewellery",
         "eyebrow": "FINE CATEGORIES",
         "title": "TIMEPIECES",
@@ -11726,31 +11726,6 @@
         "headingMain": "Discover Our ",
         "headingHighlight": "Signature Series"
       },
-      "AurelleCollections2": {
-        "sectionId": "collections",
-        "eyebrow": "SIGNATURE EDITIONS",
-        "title": "COLLECTIONS",
-        "items": [
-          {
-            "id": "royal-heritage",
-            "title": "ROYAL HERITAGE",
-            "image": "assets/images/collection-heritage.webp",
-            "alt": "Tempora Royal Heritage — 18K gold diamond-set dress timepiece"
-          },
-          {
-            "id": "nocturne",
-            "title": "NOCTURNE",
-            "image": "assets/images/collection-nocturne.webp",
-            "alt": "Tempora Nocturne — Deep-blue integrated automatic watch in midnight light"
-          },
-          {
-            "id": "sculptural-gold",
-            "title": "OBSIDIAN SPORT",
-            "image": "assets/images/collection-sculptural.webp",
-            "alt": "Tempora Obsidian Sport — Dark dial mechanical chronograph on wet slate"
-          }
-        ]
-      },
       "CavelorCollections1": {
         "eyebrow": "OUR COLLECTIONS",
         "subtitle": "A curated range of timeless styles, premium fabrics, and modern designs for every occasion.",
@@ -11915,6 +11890,31 @@
         "cardButton": "Contact Us",
         "description": "From everyday elegance to extraordinary pieces, explore jewellery that celebrates your unique story.",
         "titleAccent": "Categories"
+      },
+      "TemporaCollections1": {
+        "sectionId": "collections",
+        "eyebrow": "SIGNATURE EDITIONS",
+        "title": "COLLECTIONS",
+        "items": [
+          {
+            "id": "royal-heritage",
+            "title": "ROYAL HERITAGE",
+            "image": "assets/images/collection-heritage.webp",
+            "alt": "Tempora Royal Heritage — 18K gold diamond-set dress timepiece"
+          },
+          {
+            "id": "nocturne",
+            "title": "NOCTURNE",
+            "image": "assets/images/collection-nocturne.webp",
+            "alt": "Tempora Nocturne — Deep-blue integrated automatic watch in midnight light"
+          },
+          {
+            "id": "sculptural-gold",
+            "title": "OBSIDIAN SPORT",
+            "image": "assets/images/collection-sculptural.webp",
+            "alt": "Tempora Obsidian Sport — Dark dial mechanical chronograph on wet slate"
+          }
+        ]
       }
     },
     "ContactHero": {
@@ -14024,7 +14024,7 @@
       }
     },
     "NewArrivals": {
-      "AurelleArrivals2": {
+      "TemporaArrivals1": {
         "sectionId": "new-arrivals",
         "eyebrow": "LATEST TIMEPIECES",
         "title": "NEW ARRIVALS",
@@ -15037,7 +15037,7 @@
       }
     },
     "Craftsmanship": {
-      "AurelleCraft2": {
+      "TemporaCraft1": {
         "sectionId": "gold-diamond",
         "cards": [
           {

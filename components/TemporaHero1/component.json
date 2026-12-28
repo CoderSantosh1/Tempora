@@ -1,8 +1,8 @@
 {
-  "key": "AurelleHero2",
+  "key": "TemporaHero1",
   "sectionType": "Hero",
   "folder": "hero",
-  "name": "AurelleHero2",
+  "name": "TemporaHero1",
   "editorFields": [
     "sectionId",
     "ariaLabel",

@@ -1,6 +1,6 @@
 'use client';
 const live: any = {};
-const AURELLE_FONTS = {"stylesheet":"https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap","classes":{"heading":"font-['Cinzel',Georgia,serif]","accent":"font-['EB_Garamond',Georgia,serif]","body":"font-['Jost',system-ui,sans-serif]"}};
+const TEMPORA_FONTS = {"stylesheet":"https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap","classes":{"heading":"font-['Cinzel',Georgia,serif]","accent":"font-['EB_Garamond',Georgia,serif]","body":"font-['Jost',system-ui,sans-serif]"}};
 const PAGE_SECTION_ORDER = ["home","about","new-arrivals","gold-diamond","collections","bridal","jewellery","contact"];
 type SocialIconKey = "instagram" | "facebook" | "youtube" | "twitter";
 type AboutStatItem = { id?: string; target: number; suffix?: string; line1: string; line2: string };
@@ -10,19 +10,25 @@ function getImageSrc(key: any) {
   if (key.startsWith("/images/") || key.startsWith("/videos/")) return "assets" + key;
   return (live.images && live.images[key]) || (live.videos && live.videos[key]) || key;
 }
-function getVideoSrc(key: any) { return getImageSrc(key); }
-function ensureAurelleTheme() {
+const DEFAULT_HERO_IMAGE = "assets/images/hero-watch.webp";
+function getVideoSrc(key: any) {
+  if (typeof key !== "string" || !key.trim()) return "";
+  const t = key.trim();
+  if (/hero-ring\.mp4/i.test(t)) return "";
+  return getImageSrc(t);
+}
+function ensureTemporaTheme() {
   if (typeof document === "undefined") return;
-  if (!document.getElementById("aurelle-fonts")) {
+  if (!document.getElementById("tempora-fonts")) {
     const link = document.createElement("link");
-    link.id = "aurelle-fonts";
+    link.id = "tempora-fonts";
     link.rel = "stylesheet";
-    link.href = AURELLE_FONTS.stylesheet;
+    link.href = TEMPORA_FONTS.stylesheet;
     document.head.appendChild(link);
   }
-  if (document.getElementById("aurelle-theme")) return;
+  if (document.getElementById("tempora-theme")) return;
   const style = document.createElement("style");
-  style.id = "aurelle-theme";
+  style.id = "tempora-theme";
   style.textContent = "[data-site-theme-root]{font-family:var(--font-body,Jost,system-ui,sans-serif);color:var(--foreground,#EDF3F1);background:var(--hero-bg,#0B0909)}[data-site-theme-root] h1,[data-site-theme-root] h2,[data-site-theme-root] h3,[data-site-theme-root] h4,[data-site-theme-root] h5,[data-site-theme-root] h6{font-family:var(--font-heading,'Cinzel',Georgia,serif)}";
   document.head.appendChild(style);
 }
@@ -56,7 +62,7 @@ function mergePackContent(incoming: any, defaults: any) {
   return mapThemeUploadAssetsInData(normalizePackMedia(base));
 }
 function boot(content: any, defaults: any) {
-  ensureAurelleTheme();
+  ensureTemporaTheme();
   live.images = {"logo": "assets/images/tempora-logo-full.webp", "heroWatch": "assets/images/hero-watch.webp", "atelierSketch": "assets/images/atelier-sketch.webp", "atelierTools": "assets/images/atelier-tools.webp", "atelierRing": "assets/images/atelier-watch.webp", "newArrivalChain": "assets/images/new-arrival-emerald.webp", "hoverChain": "assets/images/hover-emerald.webp", "newArrivalRing": "assets/images/new-arrival-nocturne.webp", "hoverRing": "assets/images/hover-nocturne.webp", "newArrivalEarringsSunburst": "assets/images/new-arrival-rose.webp", "hoverEarringsSunburst": "assets/images/hover-rose.webp", "newArrivalCuff": "assets/images/new-arrival-diver.webp", "hoverCuff": "assets/images/hover-diver.webp", "newArrivalBaguetteBand": "assets/images/new-arrival-heritage.webp", "hoverBaguetteBand": "assets/images/hover-heritage.webp", "newArrivalHoops": "assets/images/new-arrival-obsidian.webp", "hoverHoops": "assets/images/hover-obsidian.webp", "newArrivalBraidedBracelet": "assets/images/new-arrival-perpetual.webp", "hoverBraidedBracelet": "assets/images/hover-perpetual.webp", "jewelleryRings": "assets/images/cat-chronographs.webp", "jewelleryRingsHover": "assets/images/cat-chronographs-hover.webp", "jewelleryNecklaces": "assets/images/cat-automatic.webp", "jewelleryNecklacesHover": "assets/images/cat-automatic-hover.webp", "jewelleryEarrings": "assets/images/cat-diver.webp", "jewelleryEarringsHover": "assets/images/cat-diver-hover.webp", "jewelleryBracelets": "assets/images/cat-dress.webp", "jewelleryBraceletsHover": "assets/images/cat-dress-hover.webp", "collectionRoyalHeritage": "assets/images/collection-heritage.webp", "collectionNocturne": "assets/images/collection-nocturne.webp", "collectionSculpturalGold": "assets/images/collection-sculptural.webp", "bridalEmeraldSuite": "assets/images/bespoke-complication.webp", "goldDiamondDiamonds": "assets/images/craft-movements.webp", "goldDiamond22k": "assets/images/craft-gold-cases.webp", "boutiqueMarble": "assets/images/boutique-marble.webp"};
   live.videos = {};
   return mergePackContent(content, defaults);
@@ -79,114 +85,111 @@ function MotionProvider({ children }: MotionProviderProps) {
 }
 
 
-import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
 
-function CraftsmanshipSection() {
-  const [activeSide, setActiveSide] = useState<"diamonds" | "gold">(
-    live.craft.cards[0]?.id ?? "diamonds"
-  );
+function HeroSection() {
+  const videoSrc = getVideoSrc(live.hero.video);
+  const heroImgSrc = getImageSrc(live.hero.heroImage || live.hero.poster || live.images?.heroWatch || DEFAULT_HERO_IMAGE);
+  const videoRef = React.useRef<HTMLVideoElement | null>(null);
 
-  const scrollToContact = () => {
-    document
-      .getElementById(live.contact.sectionId)
-      ?.scrollIntoView({ behavior: "smooth" });
-  };
+  React.useEffect(() => {
+    const el = videoRef.current;
+    if (!el || !videoSrc) return;
+    el.muted = true;
+    el.defaultMuted = true;
+    try {
+      el.load();
+      const p = el.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+    } catch {}
+  }, [videoSrc]);
 
   return (
     <section
-      id={live.craft.sectionId}
-      className="relative w-full scroll-mt-[74px] sm:scroll-mt-[84px] xl:scroll-mt-[88px] bg-[var(--hero-bg,#0B0909)] border-t border-[#2E4540] overflow-hidden"
+      id={live.hero.sectionId}
+      aria-label={live.hero.ariaLabel}
+      className="relative w-full scroll-mt-0 h-[54dvh] sm:h-[66dvh] md:h-[76dvh] lg:h-dvh min-h-[320px] sm:min-h-[420px] lg:min-h-[600px] max-h-[560px] sm:max-h-[680px] lg:max-h-[900px] pt-[54px] sm:pt-[60px] xl:pt-20 bg-[#000000] overflow-hidden flex items-center justify-center"
     >
-      {/* Split craftsmanship showcase */}
-      <div className="w-full max-w-[1600px] mx-auto grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-[#2E4540]/75">
-        {live.craft.cards.map((card, idx) => (
-          <motion.div
-            key={card.id}
-            initial={{ opacity: 0, y: 22 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{
-              duration: 0.7,
-              delay: idx * 0.1,
-              ease: [0.22, 1, 0.36, 1],
-            }}
-            onMouseEnter={() => setActiveSide(card.id)}
-            onClick={scrollToContact}
-            className="group relative min-w-0 min-h-[260px] sm:min-h-[340px] md:min-h-[380px] lg:min-h-[430px] xl:min-h-[470px] overflow-hidden bg-[var(--hero-bg,#0B0909)] cursor-pointer"
-          >
-            {activeSide === card.id && (
-              <motion.div
-                layoutId="craftsmanship-active-accent"
-                transition={{ type: "spring", stiffness: 360, damping: 32 }}
-                className="absolute inset-x-0 top-0 h-[2px] bg-[var(--primary-bg,#E5C573)] z-20 pointer-events-none"
-                aria-hidden="true"
-              />
-            )}
-
-            <img data-editor-media data-editor-media-type="image" data-editor-media-overlay="show"
-              src={getImageSrc(card.image)}
-              alt={card.alt}
-              className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+      {/* Hero watch showcase stage */}
+      <motion.div
+        initial={{ opacity: 0, scale: 1.04 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+        className="relative w-full max-w-[1600px] mx-auto h-full flex items-center justify-center overflow-hidden"
+      >
+        <motion.div
+          className="w-full h-full flex items-center justify-center will-change-transform"
+          animate={{
+            scale: [1.06, 1.18, 1.12, 1.22, 1.08, 1.15, 1.06],
+            x: ["-3%", "2%", "-2%", "3%", "-1%", "2%", "-3%"],
+            y: ["1%", "-2%", "2%", "-1%", "1%", "-2%", "1%"],
+          }}
+          transition={{
+            duration: 22,
+            repeat: Infinity,
+            ease: "easeInOut",
+            times: [0, 0.16, 0.34, 0.52, 0.7, 0.86, 1],
+          }}
+        >
+          {videoSrc ? (
+            <video
+              ref={videoRef}
+              key={videoSrc}
+              src={videoSrc}
+              poster={heroImgSrc || undefined}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              data-editor-media
+              data-editor-media-type="video"
+              data-editor-media-overlay="show"
+              data-editor-media-src={videoSrc}
+              className="w-full h-full object-cover object-center brightness-105 contrast-110 saturate-105"
+            >
+              <source src={videoSrc} data-editor-media data-editor-media-type="video" data-editor-media-overlay="show" data-editor-media-src={videoSrc} type={live.hero.videoType || "video/mp4"} />
+            </video>
+          ) : (
+            <img
+              src={heroImgSrc}
+              alt={live.hero.heroImageAlt || live.hero.ariaLabel}
+              data-editor-media
+              data-editor-media-type="image"
+              data-editor-media-overlay="show"
+              data-editor-media-src={heroImgSrc}
+              className="w-full h-full object-cover object-center brightness-105 contrast-108 saturate-105"
             />
+          )}
+        </motion.div>
+        {/* Subtle dark vignette for luxury depth */}
+        <div
+          className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_center,transparent_40%,rgba(11,9,9,0.68)_100%)]"
+          aria-hidden="true"
+        />
+      </motion.div>
 
-            <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-[var(--hero-bg,#0B0909)] via-[var(--hero-bg,#0B0909)]/60 to-transparent pointer-events-none" />
-
-            <div className="absolute bottom-3 sm:bottom-5 lg:bottom-6 left-4 xl:left-6 z-10">
-              <p className="text-sm uppercase tracking-[0.16em] text-[var(--primary-bg,#E5C573)]">
-                {card.eyebrow}
-              </p>
-              <h2
-                className={`mt-1 sm:mt-2 ${AURELLE_FONTS.classes.heading} text-[1.75rem] sm:text-[2.25rem] lg:text-[2.65rem] xl:text-[2.75rem] font-normal uppercase tracking-[0.06em] text-[#FFFFFF] leading-none`}
-              >
-                {card.title}
-              </h2>
-              <a
-                href={card.ctaHref}
-                onClick={(e) => {
-                  e.stopPropagation();
-                }}
-                className="mt-2 sm:mt-3.5 inline-flex items-center gap-2 text-sm uppercase tracking-[0.12em] text-[var(--primary-bg,#E5C573)] group-hover:text-[#FFFFFF] transition-colors"
-              >
-                <span>{card.ctaLabel}</span>
-                <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </a>
-            </div>
-          </motion.div>
-        ))}
-      </div>
+      {/* Bottom gold divider */}
+      <div
+        className="absolute inset-x-0 bottom-0 h-[2px] z-[2] pointer-events-none bg-gradient-to-r from-transparent via-[var(--primary-bg,#C9A253)]/85 to-transparent"
+        aria-hidden="true"
+      />
     </section>
   );
 }
 
 const DEFAULTS = {
-  "sectionId": "gold-diamond",
-  "cards": [
-    {
-      "id": "diamonds",
-      "eyebrow": "01 / CALIBRE",
-      "title": "MOVEMENTS",
-      "image": "assets/images/craft-movements.webp",
-      "alt": "Master watchmaker inspecting intricate Swiss mechanical watch gears",
-      "ctaLabel": "Contact Us",
-      "ctaHref": "#contact"
-    },
-    {
-      "id": "gold",
-      "eyebrow": "02 / METALLURGY",
-      "title": "18K GOLD CASES",
-      "image": "assets/images/craft-gold-cases.webp",
-      "alt": "Hand-finished 18K rose gold integrated watch case and bracelet",
-      "ctaLabel": "Contact Us",
-      "ctaHref": "#contact"
-    }
-  ]
+  "sectionId": "home",
+  "ariaLabel": "Tempora Haute Horlogerie Showcase",
+  "heroImage": "assets/images/hero-watch.webp",
+  "heroImageAlt": "Tempora 18K rose gold emerald-dial mechanical chronograph showcase",
+  "video": "",
+  "videoType": "video/mp4"
 };
-export default function AurelleCraft2({ data: incomingData, content }: { data?: any; content?: any }) {
+export default function TemporaHero1({ data: incomingData, content }: { data?: any; content?: any }) {
   const data = boot(incomingData ?? content, DEFAULTS);
-  live.craft = data; if (!live.contact) live.contact = { sectionId: "contact" }; const view = <CraftsmanshipSection />;
+  live.hero = data; const view = <HeroSection />;
   return <MotionProvider>{view}</MotionProvider>;
 }
-(AurelleCraft2 as any).editorFields = ["sectionId","cards"];
-(AurelleCraft2 as any).defaults = DEFAULTS;
+(TemporaHero1 as any).editorFields = ["sectionId","ariaLabel","heroImage","heroImageAlt","video","videoType"];
+(TemporaHero1 as any).defaults = DEFAULTS;

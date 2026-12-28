@@ -1,6 +1,6 @@
 'use client';
 const live: any = {};
-const AURELLE_FONTS = {"stylesheet":"https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap","classes":{"heading":"font-['Cinzel',Georgia,serif]","accent":"font-['EB_Garamond',Georgia,serif]","body":"font-['Jost',system-ui,sans-serif]"}};
+const TEMPORA_FONTS = {"stylesheet":"https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap","classes":{"heading":"font-['Cinzel',Georgia,serif]","accent":"font-['EB_Garamond',Georgia,serif]","body":"font-['Jost',system-ui,sans-serif]"}};
 const PAGE_SECTION_ORDER = ["home","about","new-arrivals","gold-diamond","collections","bridal","jewellery","contact"];
 type SocialIconKey = "instagram" | "facebook" | "youtube" | "twitter";
 type AboutStatItem = { id?: string; target: number; suffix?: string; line1: string; line2: string };
@@ -11,18 +11,18 @@ function getImageSrc(key: any) {
   return (live.images && live.images[key]) || (live.videos && live.videos[key]) || key;
 }
 function getVideoSrc(key: any) { return getImageSrc(key); }
-function ensureAurelleTheme() {
+function ensureTemporaTheme() {
   if (typeof document === "undefined") return;
-  if (!document.getElementById("aurelle-fonts")) {
+  if (!document.getElementById("tempora-fonts")) {
     const link = document.createElement("link");
-    link.id = "aurelle-fonts";
+    link.id = "tempora-fonts";
     link.rel = "stylesheet";
-    link.href = AURELLE_FONTS.stylesheet;
+    link.href = TEMPORA_FONTS.stylesheet;
     document.head.appendChild(link);
   }
-  if (document.getElementById("aurelle-theme")) return;
+  if (document.getElementById("tempora-theme")) return;
   const style = document.createElement("style");
-  style.id = "aurelle-theme";
+  style.id = "tempora-theme";
   style.textContent = "[data-site-theme-root]{font-family:var(--font-body,Jost,system-ui,sans-serif);color:var(--foreground,#EDF3F1);background:var(--hero-bg,#0B0909)}[data-site-theme-root] h1,[data-site-theme-root] h2,[data-site-theme-root] h3,[data-site-theme-root] h4,[data-site-theme-root] h5,[data-site-theme-root] h6{font-family:var(--font-heading,'Cinzel',Georgia,serif)}";
   document.head.appendChild(style);
 }
@@ -56,7 +56,7 @@ function mergePackContent(incoming: any, defaults: any) {
   return mapThemeUploadAssetsInData(normalizePackMedia(base));
 }
 function boot(content: any, defaults: any) {
-  ensureAurelleTheme();
+  ensureTemporaTheme();
   live.images = {"logo": "assets/images/tempora-logo-full.webp", "heroWatch": "assets/images/hero-watch.webp", "atelierSketch": "assets/images/atelier-sketch.webp", "atelierTools": "assets/images/atelier-tools.webp", "atelierRing": "assets/images/atelier-watch.webp", "newArrivalChain": "assets/images/new-arrival-emerald.webp", "hoverChain": "assets/images/hover-emerald.webp", "newArrivalRing": "assets/images/new-arrival-nocturne.webp", "hoverRing": "assets/images/hover-nocturne.webp", "newArrivalEarringsSunburst": "assets/images/new-arrival-rose.webp", "hoverEarringsSunburst": "assets/images/hover-rose.webp", "newArrivalCuff": "assets/images/new-arrival-diver.webp", "hoverCuff": "assets/images/hover-diver.webp", "newArrivalBaguetteBand": "assets/images/new-arrival-heritage.webp", "hoverBaguetteBand": "assets/images/hover-heritage.webp", "newArrivalHoops": "assets/images/new-arrival-obsidian.webp", "hoverHoops": "assets/images/hover-obsidian.webp", "newArrivalBraidedBracelet": "assets/images/new-arrival-perpetual.webp", "hoverBraidedBracelet": "assets/images/hover-perpetual.webp", "jewelleryRings": "assets/images/cat-chronographs.webp", "jewelleryRingsHover": "assets/images/cat-chronographs-hover.webp", "jewelleryNecklaces": "assets/images/cat-automatic.webp", "jewelleryNecklacesHover": "assets/images/cat-automatic-hover.webp", "jewelleryEarrings": "assets/images/cat-diver.webp", "jewelleryEarringsHover": "assets/images/cat-diver-hover.webp", "jewelleryBracelets": "assets/images/cat-dress.webp", "jewelleryBraceletsHover": "assets/images/cat-dress-hover.webp", "collectionRoyalHeritage": "assets/images/collection-heritage.webp", "collectionNocturne": "assets/images/collection-nocturne.webp", "collectionSculpturalGold": "assets/images/collection-sculptural.webp", "bridalEmeraldSuite": "assets/images/bespoke-complication.webp", "goldDiamondDiamonds": "assets/images/craft-movements.webp", "goldDiamond22k": "assets/images/craft-gold-cases.webp", "boutiqueMarble": "assets/images/boutique-marble.webp"};
   live.videos = {};
   return mergePackContent(content, defaults);
@@ -193,7 +193,7 @@ function NewArrivalsSection() {
             {live.arrivals.eyebrow}
           </p>
           <h2
-            className={`${AURELLE_FONTS.classes.heading} text-[1.75rem] sm:text-[2.25rem] lg:text-[2.65rem] xl:text-[2.75rem] font-normal uppercase tracking-[0.1em] text-[#FFFFFF] leading-tight`}
+            className={`${TEMPORA_FONTS.classes.heading} text-[1.75rem] sm:text-[2.25rem] lg:text-[2.65rem] xl:text-[2.75rem] font-normal uppercase tracking-[0.1em] text-[#FFFFFF] leading-tight`}
           >
             {live.arrivals.title}
           </h2>
@@ -310,7 +310,7 @@ function NewArrivalsSection() {
 
                         <div className="mt-3 sm:mt-4 w-full text-center px-1">
                           <h3
-                            className={`${AURELLE_FONTS.classes.accent} text-[20px] sm:text-[22px] font-medium tracking-[0.02em] transition-colors line-clamp-1 ${
+                            className={`${TEMPORA_FONTS.classes.accent} text-[20px] sm:text-[22px] font-medium tracking-[0.02em] transition-colors line-clamp-1 ${
                               isRevealed ? "text-[var(--primary-bg,#E5C573)]" : "text-[#FFFFFF]"
                             }`}
                           >
@@ -402,10 +402,10 @@ const DEFAULTS = {
     }
   ]
 };
-export default function AurelleArrivals2({ data: incomingData, content }: { data?: any; content?: any }) {
+export default function TemporaArrivals1({ data: incomingData, content }: { data?: any; content?: any }) {
   const data = boot(incomingData ?? content, DEFAULTS);
   live.arrivals = data; if (!live.contact) live.contact = { sectionId: "contact" }; const view = <NewArrivalsSection />;
   return <MotionProvider>{view}</MotionProvider>;
 }
-(AurelleArrivals2 as any).editorFields = ["sectionId","eyebrow","title","autoPlayMs","controls","hoverAltSuffix","items"];
-(AurelleArrivals2 as any).defaults = DEFAULTS;
+(TemporaArrivals1 as any).editorFields = ["sectionId","eyebrow","title","autoPlayMs","controls","hoverAltSuffix","items"];
+(TemporaArrivals1 as any).defaults = DEFAULTS;

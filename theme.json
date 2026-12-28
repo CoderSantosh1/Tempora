@@ -20,16 +20,16 @@
     "Footer"
   ],
   "sectionVariants": {
-    "Hero": "AurelleHero2",
-    "About": "AurelleAbout2",
-    "Bridal": "AurelleBridal2",
-    "Footer": "AurelleFooter2",
-    "Header": "AurelleHeader2",
-    "Contact": "AurelleContact2",
-    "Jewellery": "AurelleJewellery2",
-    "Collections": "AurelleCollections2",
-    "NewArrivals": "AurelleArrivals2",
-    "Craftsmanship": "AurelleCraft2"
+    "Hero": "TemporaHero1",
+    "About": "TemporaAbout1",
+    "Bridal": "TemporaBridal1",
+    "Footer": "TemporaFooter1",
+    "Header": "TemporaHeader1",
+    "Contact": "TemporaContact1",
+    "Jewellery": "TemporaJewellery1",
+    "Collections": "TemporaCollections1",
+    "NewArrivals": "TemporaArrivals1",
+    "Craftsmanship": "TemporaCraft1"
   },
   "variables": {
     "--hero-bg": "#0B0909",

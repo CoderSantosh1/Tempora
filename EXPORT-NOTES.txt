@@ -4,10 +4,8 @@ Export key: tempora-watches-20261228143000-export
 Brand: Tempora Haute Horlogerie (Luxury Watches)
 Fonts: Cinzel (headings) / EB Garamond (accent) / Jost (body & UI)
 Design & palette: Preserved (#0B0909 obsidian, #2E4540 emerald, #C9A253 / #E5C573 gold)
-Prefix rename: none (sectionVariants kept intact for seamless upload)
-Component renames: none
+Prefix rename: Aurelle*2 -> Tempora*1 (folders, files, manifests, theme.json, content.json, imports)
 
 Next steps:
-1) Preview locally or review assets/images/
+1) Upload tempora-watches-export.zip at /admin/theme-upload (excludes node_modules, dist, local Vite files)
 2) Confirm categorySlug in theme.json matches your CMS category (kept "fashion-apparel" for compatibility)
-3) ZIP this folder and upload at /admin/theme-upload

@@ -1,8 +1,8 @@
 {
-  "key": "AurelleHeader2",
+  "key": "TemporaHeader1",
   "sectionType": "Header",
   "folder": "header",
-  "name": "AurelleHeader2",
+  "name": "TemporaHeader1",
   "editorFields": [
     "logoImage",
     "logoAlt",
